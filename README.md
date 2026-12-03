@@ -66,9 +66,9 @@ Seguire i seguenti passaggi per eseguire il progetto in locale.
 
 ### Clonazione e Setup dell'Ambiente
 Scaricare tutti i file del repository da GitHub (tramite il pulsante **Code -> Download ZIP** ed estraendo la cartella sul proprio computer, oppure clonando il repository con `git clone`).
-Aprire il terminale ed entrare nella cartella del progetto appena scaricata:
+Aprire il terminale ed entrare nella cartella del progetto appena scaricata ed estratta:
 
-cd percorso/della/cartella_download
+cd percorso/della/cartella_download/`passero-pw-main`
 * **Accedere alla directory**  principale del progetto contenente i file sorgente (es. `requirements.txt`, `app.py`).
 * **Su macOS / Linux:** l'estrazione crea direttamente una singola cartella `passero-pw-main`. Entrare in questa directory.
 * **Su Windows:** l'utility di estrazione predefinita crea spesso una cartella contenitore `passero-pw-main` con al suo interno una sottocartella omonima (`passero-pw-main/passero-pw-main`). Assicurarsi di entrare nella **directory più interna** dove risiedono i file sorgente.
