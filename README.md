@@ -68,8 +68,13 @@ Seguire i seguenti passaggi per eseguire il progetto in locale.
 Scaricare tutti i file del repository da GitHub (tramite il pulsante **Code -> Download ZIP** ed estraendo la cartella sul proprio computer, oppure clonando il repository con `git clone`).
 Aprire il terminale ed entrare nella cartella del progetto appena scaricata:
 ```bash
-cd nome_della_cartella
+cd percorso/della/cartella_download
 ```
+Estrai il file .zip. Verrà creata una cartella principale chiamata passero-pw-main, contenente al suo interno una sottocartella omonima con tutti i file sorgente. Entra direttamente nella directory interna e crea qui l'ambiente virtuale:
+```bash
+cd passero-pw-main/passero-pw-main
+```
+
 ## Creare e attivare l'ambiente virtuale al suo interno:
 **Su Windows:**
 ```bash
