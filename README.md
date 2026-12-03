@@ -70,7 +70,6 @@ Aprire il terminale ed entrare nella cartella del progetto appena scaricata:
 
 cd percorso/della/cartella_download
 
-> [!IMPORTANTE]
 > Estrai il file .zip. Verrà creata una cartella principale chiamata `passero-pw-main`, contenente al suo interno una **sottocartella omonima** con tutti i file sorgente. Entra direttamente nella directory interna e crea qui l'ambiente virtuale.
 
 cd cartella_download/passero-pw-main/passero-pw-main
