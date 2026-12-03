@@ -68,11 +68,20 @@ Seguire i seguenti passaggi per eseguire il progetto in locale.
 Scaricare tutti i file del repository da GitHub (tramite il pulsante **Code -> Download ZIP** ed estraendo la cartella sul proprio computer, oppure clonando il repository con `git clone`).
 Aprire il terminale ed entrare nella cartella del progetto appena scaricata ed estratta:
 
-* **Accedere alla directory**  principale del progetto contenente i file sorgente (es. `requirements.txt`, `app.py`).
-* **Su macOS / Linux:** l'estrazione crea direttamente una singola cartella `passero-pw-main`. Entrare in questa directory.
-* cd percorso/della/cartella_download/`passero-pw-main` **Su macOS**
-* **Su Windows:** l'utility di estrazione predefinita crea spesso una cartella contenitore `passero-pw-main` con al suo interno una sottocartella omonima (`passero-pw-main/passero-pw-main`). Assicurarsi di entrare nella **directory più interna** dove risiedono i file sorgente.
-* cd percorso/della/cartella_download/`passero-pw-main`/`passero-pw-main` **Spesso Su Windows**
+* **Accedere alla directory del progetto**
+
+> [!IMPORTANT]
+> **Attenzione al percorso di estrazione (macOS vs Windows):**
+> Quando si scarica ed estrae lo ZIP da GitHub, i sistemi operativi gestiscono le cartelle in modo diverso. Assicurati di entrare nella cartella che contiene effettivamente i file sorgente:
+>
+> * **Su macOS / Linux** (viene creata una sola cartella):
+>   ```bash
+>   cd percorso/della/cartella_download/passero-pw-main
+>   ```
+> * **Su Windows** (l'estrazione crea spesso una **sottocartella omonima**):
+>   ```bash
+>   cd percorso/della/cartella_download/passero-pw-main/passero-pw-main
+>   ```
 
 ## Creare e attivare l'ambiente virtuale al suo interno:
 **Su Windows:**
