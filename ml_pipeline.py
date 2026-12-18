@@ -59,9 +59,9 @@ df_k.to_csv('valutazione_k.csv', index=False)  # letto dalla dashboard per i gra
 print("Confronto configurazioni:")
 print(df_k.to_string(index=False))
 
-# 5. Applicazione K-Means con k scelto (3, coerente con i 3 profili latenti
-#    e con l'intervallo 3-5 richiesto dalla traccia)
-K_SCELTO = 3  # scelto con gomito e silhouette
+# 5. K-Means con k scelto: K_SCELTO è stato fissato dopo aver letto il confronto
+#    precedente (gomito e silhouette, righe 50-60), senza creare un file .py separato
+K_SCELTO = 3  # scelto con gomito e silhouette; coerente con i 3 profili e con la traccia (3-5)
 kmeans = KMeans(n_clusters=K_SCELTO, random_state=42, n_init=10)  # n_init=10: 10 avvii, tiene il migliore
 df['Cluster_ID'] = kmeans.fit_predict(X_scaled)  # calcola i centroidi e assegna 0, 1 o 2
 
