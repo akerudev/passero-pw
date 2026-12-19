@@ -13,7 +13,7 @@ Questo repository contiene il codice sorgente e la documentazione relativi al Pr
 
 Il progetto mira a progettare e implementare un sistema per la segmentazione automatica della clientela di una startup digitale, utilizzando tecniche di Machine Learning non supervisionato (K-Means) e fornendo una dashboard interattiva per l'analisi dei risultati.
 
-Altri miei progetti, post e articoli di approfondimento sono raccolti nel mio portfolio personale su GitHub Pages, accessibile all'indirizzo [akeru.github.io](https://akerudev.github.io/).
+Altri progetti, post e articoli di approfondimento sono raccolti nel mio portfolio personale su GitHub Pages, accessibile all'indirizzo [akeru.github.io](https://akerudev.github.io/).
 
 ## 🎥 Demo del Progetto
 > [!NOTE]
