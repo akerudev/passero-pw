@@ -16,7 +16,6 @@ Il progetto mira a progettare e implementare un sistema per la segmentazione aut
 Altri progetti, post e articoli di approfondimento sono raccolti nel mio portfolio personale su GitHub Pages, accessibile all'indirizzo [akerudev.github.io](https://akerudev.github.io/).
 
 ## 🎥 $\color{#2563EB}{\textsf{Demo del Progetto}}$
-![Demo del Progetto](https://img.shields.io/badge/🎥_Demo_del_Progetto-2563EB?style=for-the-badge)
 > [!NOTE]
 > * **Nota sulla qualità video:** Il file è stato compresso per rispettare il limite massimo di 10 MB imposto da GitHub per l'embedding diretto nei file Markdown. La risoluzione ridotta è dovuta esclusivamente a questo vincolo tecnico.
 > * **Voce narrante (AI):** L'audio del video è stato generato tramite sintesi vocale basata su Intelligenza Artificiale per garantire una narrazione chiara e uniforme.
