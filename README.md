@@ -12,7 +12,7 @@
 Questo repository contiene il codice sorgente e la documentazione relativi al Project Work finale per il corso di studi in Informatica per le Aziende Digitali (Università Telematica Pegaso). 
 
 Il progetto mira a progettare e implementare un sistema per la segmentazione automatica della clientela di una startup digitale, utilizzando tecniche di Machine Learning non supervisionato (K-Means) e fornendo una dashboard interattiva per l'analisi dei risultati.
-## Il portfolio completo degli altri miei progetti, unitamente a post e articoli di approfondimento, è consultabile presso la mia pagina personale su GitHub Pages: hackero-dev.github.io.
+Altri miei progetti, post e articoli di approfondimento sono raccolti nel mio portfolio personale su GitHub Pages, accessibile all'indirizzo [akeru.github.io](https://akerudev.github.io/).
 
 ## 🎥 Demo del Progetto
 > [!NOTE]
