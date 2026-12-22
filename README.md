@@ -50,7 +50,7 @@ https://github.com/user-attachments/assets/e48b6e4e-d30d-4818-b7d8-982bd0d4200e
 - `tabella_1_confronto_k.png`: Confronto tra le configurazioni (k da 2 a 6).
 - `tabella_2_profilo_medio_segmenti.png`: Profilo medio segmenti.
 
-*(I file `.csv` e i modelli salvati `.pkl` verranno generati automaticamente durante l'esecuzione degli script).*
+*(I file `.csv` presenti nel repository sono quelli già generati durante lo sviluppo e sono inclusi come esempio. Eseguendo gli script vengono rigenerati e sovrascritti: grazie al seed fisso, i risultati sono riproducibili. I modelli `.pkl` non sono inclusi e vengono creati eseguendo `ml_pipeline.py`, passaggio necessario prima di avviare la dashboard. Le immagini `.png` sono statiche e non vengono rigenerate dagli script).*
 
 ## ⚙️ Requisiti di Sistema
 
